@@ -1,0 +1,6 @@
+Name: Richard Testimony Temijuayolo
+Matric Number: 250000395
+Machine Learning Algorithm Used:Linear Regression
+Model persistence method used: Joblib
+Live URL of the hosted application: https://house-price-prediction-9va2cqixkyd8eplhmr73wb.streamlit.app/
+GitHub repository link: https://github.com/Richard-04/House-Price-Prediction
