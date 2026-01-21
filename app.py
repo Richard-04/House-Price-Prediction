@@ -4,12 +4,12 @@ import numpy as np
 import joblib
 
 # -----------------------
-# Load model, features, and optional scaler
+# Load model and features
 # -----------------------
 model = joblib.load("model/house_price_model.pkl")
 features = joblib.load("model/model_features.pkl")
 
-# If you used scaling during training, uncomment the next line
+# Optional: if you used scaling
 # scaler = joblib.load("model/scaler.pkl")
 
 # -----------------------
@@ -69,8 +69,4 @@ if st.button("Predict House Price 💰"):
     # prediction = model.predict(input_scaled)[0]
 
     prediction = model.predict(input_df)[0]
-<<<<<<< HEAD
-=======
-
->>>>>>> edf0eea (New deployment)
     st.success(f"💰 Estimated House Price: ${prediction:,.2f}")
